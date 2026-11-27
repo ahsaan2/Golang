@@ -1,0 +1,11 @@
+TCP protocl:
+Is a communication protocol that allows two devices to exchange data reliably over a network, such as internet
+- TCP operates at the Transport layer of the OSI model. It works with IP, which is responsible for addressing and 
+routing packets between devices.
+
+Working 
+Client / sender -->> [TCP protocol] --> IP Network --> Receiver / Server
+
+Relieble data transfer using SYN - ACK
+TCP also retransmits data when the loss is detected. 
+Ordered delivery & Connection termination when the endpoints close the connection when communication is complete.

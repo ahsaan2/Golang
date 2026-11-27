@@ -1,0 +1,8 @@
+Go manages memory automatically, but understanding how it decides where things live and when they get freed makes a big difference to performance/
+
+-- There are 4 parts:
+1. Allocation: Stack and Heap
+2. The Heap allocator
+3. Garbage Collector
+4. Tuning Knobs
+

@@ -1,0 +1,6 @@
+CHI package:- lightweight http router used to build web-servers and 
+REST APIs
+It helps you define endpoints, route incoming requests to the correct functions, and 
+apply middleware such as logging, authentication and request timeouts
+
+Think of it as a way to organize the HTTP endpoints of your Go applications.
