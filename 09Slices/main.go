@@ -29,7 +29,7 @@ func main() {
 
 	// slicing an existing slice
 
-	fruitList = append(fruitList[1:3]) //extracting a portion of the slice, end is always exclusive, so it will extract elements from index 1 to 2
+	// fruitList = append(fruitList[1:3]) //extracting a portion of the slice, end is always exclusive, so it will extract elements from index 1 to 2
 	fmt.Println(fruitList)
 
 	// append re-allocate the memory and all of the values will be accomodated.
@@ -56,6 +56,10 @@ func main() {
 	courses = append(courses[:idx], courses[idx+1:]...)
 	fmt.Println(courses)
 
+	// Emptying a slice, set's all of the slice's elements to their zero value.
+	// the length of the slice remains unchanged
+	clear(courses)
+	fmt.Println("cources are ", courses, "length of cources is", len(courses))
 	sort.Ints(highScores)
 
 }
